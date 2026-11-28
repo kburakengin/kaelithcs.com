@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-11-28T09:00:00.000Z",
-      "tur": "2500 ELO Yolu #30",
-      "short": false,
-      "baslik": "2120'DEN 2123'E: +3 ELO, MIRAGE 13-1 | 2500 ELO Yolu #30",
-      "url": "https://www.youtube.com/watch?v=vG0yeDgI0fk"
-    },
-    {
       "zaman": "2026-11-28T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-11-28T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Geliyorlar agam",
+      "url": "https://www.youtube.com/shorts/ZMfDL7Kj1tM"
     },
     {
       "zaman": "2026-11-29T09:30:00.000Z",
