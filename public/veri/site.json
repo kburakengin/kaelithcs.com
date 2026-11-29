@@ -42,6 +42,11 @@
       "short": false
     },
     {
+      "zaman": "2026-11-30T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
       "zaman": "2026-11-30T15:00:00.000Z",
       "tur": "Short",
       "short": true
@@ -67,7 +72,37 @@
       "short": true
     },
     {
+      "zaman": "2026-12-02T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
       "zaman": "2026-12-02T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-02T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-03T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-04T09:00:00.000Z",
+      "tur": "Tam maç",
+      "short": false
+    },
+    {
+      "zaman": "2026-12-04T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-04T15:00:00.000Z",
       "tur": "Short",
       "short": true
     },
@@ -80,6 +115,21 @@
       "zaman": "2026-12-05T09:00:00.000Z",
       "tur": "2500 ELO Yolu",
       "short": false
+    },
+    {
+      "zaman": "2026-12-05T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-05T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-06T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
     }
   ],
   "elo": {
