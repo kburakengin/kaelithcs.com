@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-11-28T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Eco round girişi: 3K | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/Nmfk5wQjnf4"
-    },
-    {
       "zaman": "2026-11-28T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-11-29T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Project Pan, pistol round sürümü | CS2 Nuke",
+      "url": "https://www.youtube.com/shorts/P4PjswMhAgE"
     },
     {
       "zaman": "2026-11-29T17:00:00.000Z",
@@ -128,6 +123,11 @@
     },
     {
       "zaman": "2026-12-06T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-06T15:00:00.000Z",
       "tur": "Short",
       "short": true
     }
