@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-11-28T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Bu nasıl 4K? | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/BhVCxEWThfo"
-    },
-    {
       "zaman": "2026-11-28T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-11-29T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bunu yapmak yasal olmamalı 🤯 4K | CS2 Mirage",
+      "url": "https://www.youtube.com/shorts/MXtx1jLJUfI"
     },
     {
       "zaman": "2026-11-29T17:00:00.000Z",
