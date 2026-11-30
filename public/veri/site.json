@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-11-29T17:00:00.000Z",
-      "tur": "KAELITH İFŞA #8",
-      "short": false,
-      "baslik": "24 kez bomba elimdeyken öldüm 🧨 | KAELITH İFŞA #8",
-      "url": "https://www.youtube.com/watch?v=6FL7P8k4hHY"
-    },
-    {
       "zaman": "2026-11-29T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-11-30T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bir tane daha öldü, belki bir tane daha | CS2 Mirage",
+      "url": "https://www.youtube.com/shorts/KmAe57FwhJc"
     },
     {
       "zaman": "2026-11-30T15:00:00.000Z",
