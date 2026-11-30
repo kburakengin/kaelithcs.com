@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-11-30T09:00:00.000Z",
-      "tur": "2500 ELO Yolu #31",
-      "short": false,
-      "baslik": "2123'TEN 2134'E: +11 ELO, CACHE 13-11 | 2500 ELO Yolu #31",
-      "url": "https://www.youtube.com/watch?v=uf5_h991qec"
-    },
-    {
       "zaman": "2026-11-30T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-11-30T19:30:00.000Z",
       "tur": "Konuşma",
-      "short": false
+      "short": false,
+      "baslik": "\"Belki maldır\" dedik, değilmiş | CS2 Anubis",
+      "url": "https://www.youtube.com/watch?v=tyvh3gohPws"
     },
     {
       "zaman": "2026-12-01T09:30:00.000Z",
@@ -110,6 +105,11 @@
       "zaman": "2026-12-06T19:30:00.000Z",
       "tur": "Short",
       "short": true
+    },
+    {
+      "zaman": "2026-12-07T19:30:00.000Z",
+      "tur": "Konuşma",
+      "short": false
     }
   ],
   "elo": {
