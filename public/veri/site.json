@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-11-29T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Bu nasıl 3K? | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/Budgx73MxRk"
-    },
-    {
       "zaman": "2026-11-30T09:00:00.000Z",
       "tur": "2500 ELO Yolu #31",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-11-30T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Noluyo laa",
+      "url": "https://www.youtube.com/shorts/KDi5qsk_5a8"
     },
     {
       "zaman": "2026-11-30T19:30:00.000Z",
