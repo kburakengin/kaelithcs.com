@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-11-30T19:30:00.000Z",
-      "tur": "Konuşma",
-      "short": false,
-      "baslik": "\"Belki maldır\" dedik, değilmiş | CS2 Anubis",
-      "url": "https://www.youtube.com/watch?v=tyvh3gohPws"
-    },
-    {
       "zaman": "2026-12-01T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-01T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bunu yapmak yasal olmamalı 🤯 4K | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/1coPMC9qtYE"
     },
     {
       "zaman": "2026-12-02T09:00:00.000Z",
