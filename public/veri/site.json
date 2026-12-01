@@ -37,6 +37,11 @@
       "short": true
     },
     {
+      "zaman": "2026-12-02T09:00:00.000Z",
+      "tur": "2500 ELO Yolu",
+      "short": false
+    },
+    {
       "zaman": "2026-12-02T09:30:00.000Z",
       "tur": "Short",
       "short": true
@@ -55,6 +60,11 @@
       "zaman": "2026-12-03T09:30:00.000Z",
       "tur": "Short",
       "short": true
+    },
+    {
+      "zaman": "2026-12-03T19:30:00.000Z",
+      "tur": "Konuşma",
+      "short": false
     },
     {
       "zaman": "2026-12-04T09:00:00.000Z",
@@ -82,6 +92,11 @@
       "short": false
     },
     {
+      "zaman": "2026-12-05T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
       "zaman": "2026-12-05T15:00:00.000Z",
       "tur": "Short",
       "short": true
@@ -102,7 +117,27 @@
       "short": true
     },
     {
+      "zaman": "2026-12-06T17:00:00.000Z",
+      "tur": "KAELITH İFŞA",
+      "short": false
+    },
+    {
       "zaman": "2026-12-06T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-07T09:00:00.000Z",
+      "tur": "2500 ELO Yolu",
+      "short": false
+    },
+    {
+      "zaman": "2026-12-07T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-07T15:00:00.000Z",
       "tur": "Short",
       "short": true
     },
@@ -113,7 +148,7 @@
     }
   ],
   "elo": {
-    "simdi": 2241,
+    "simdi": 2181,
     "baslangic": 2000,
     "hedef": 2500,
     "maclar": [
@@ -480,6 +515,14 @@
       {
         "zaman": "2026-11-29T22:30:21.997Z",
         "elo": 2241
+      },
+      {
+        "zaman": "2026-11-30T22:58:47.184Z",
+        "elo": 2211
+      },
+      {
+        "zaman": "2026-11-30T23:50:05.400Z",
+        "elo": 2181
       }
     ]
   },
