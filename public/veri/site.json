@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-02T09:00:00.000Z",
-      "tur": "2500 ELO Yolu #33",
-      "short": false,
-      "baslik": "TAŞI TAŞI NEREYE KADAR? 9-13, DUST2 | 2500 ELO Yolu #33",
-      "url": "https://www.youtube.com/watch?v=ar-W31LGiZw"
-    },
-    {
       "zaman": "2026-12-02T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-02T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Gördün mü? | CS2 Nuke",
+      "url": "https://www.youtube.com/shorts/MylxpFDqCLs"
     },
     {
       "zaman": "2026-12-03T09:30:00.000Z",
@@ -143,6 +138,11 @@
     },
     {
       "zaman": "2026-12-09T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-09T19:30:00.000Z",
       "tur": "Short",
       "short": true
     }
