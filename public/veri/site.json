@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-01T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "AK-47 ile 4K | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/_A_8BTstEXs"
-    },
-    {
       "zaman": "2026-12-01T15:00:00.000Z",
       "tur": "Silah Derlemesi #3",
       "short": false,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-02T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
-      "short": false
+      "tur": "2500 ELO Yolu #33",
+      "short": false,
+      "baslik": "TAŞI TAŞI NEREYE KADAR? 9-13, DUST2 | 2500 ELO Yolu #33",
+      "url": "https://www.youtube.com/watch?v=ar-W31LGiZw"
     },
     {
       "zaman": "2026-12-02T09:30:00.000Z",
