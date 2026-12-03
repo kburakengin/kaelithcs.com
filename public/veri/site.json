@@ -128,7 +128,7 @@
     },
     {
       "zaman": "2026-12-09T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
+      "tur": "Tam maç",
       "short": false
     },
     {
@@ -148,7 +148,7 @@
     }
   ],
   "elo": {
-    "simdi": 2179,
+    "simdi": 2189,
     "baslangic": 2000,
     "hedef": 2500,
     "maclar": [
