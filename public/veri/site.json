@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-03T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "9-13'lük maçtan bir tutam teselli | CS2 Nuke",
-      "url": "https://www.youtube.com/shorts/mxFrb3ulnZk"
-    },
-    {
       "zaman": "2026-12-03T19:30:00.000Z",
       "tur": "Konuşma",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-04T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Şöyle bir, şuralara bakayım dedim | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/4cVHWe77pkA"
     },
     {
       "zaman": "2026-12-04T15:00:00.000Z",
