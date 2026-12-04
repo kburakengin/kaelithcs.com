@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-02T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Gördün mü? | CS2 Nuke",
-      "url": "https://www.youtube.com/shorts/MylxpFDqCLs"
-    },
-    {
       "zaman": "2026-12-03T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-04T09:00:00.000Z",
       "tur": "Tam maç",
-      "short": false
+      "short": false,
+      "baslik": "SERİ BURADA BİTER Mİ? Anubis 6-13",
+      "url": "https://www.youtube.com/watch?v=yFJdjnifH_Y"
     },
     {
       "zaman": "2026-12-04T09:30:00.000Z",
