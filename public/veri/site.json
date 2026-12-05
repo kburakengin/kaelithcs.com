@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-04T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "M4A4 ile 3K | CS2 Nuke",
-      "url": "https://www.youtube.com/shorts/jb-ejXJbTWY"
-    },
-    {
       "zaman": "2026-12-05T09:00:00.000Z",
       "tur": "2500 ELO Yolu #32",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-05T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Nereye kurdunuz la C4'ü | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/udG6IhnnTQs"
     },
     {
       "zaman": "2026-12-05T19:30:00.000Z",
