@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-04T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Şöyle bir, şuralara bakayım dedim | CS2 Ancient",
-      "url": "https://www.youtube.com/shorts/4cVHWe77pkA"
-    },
-    {
       "zaman": "2026-12-04T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-05T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
-      "short": false
+      "tur": "2500 ELO Yolu #32",
+      "short": false,
+      "baslik": "RAKİBE ŞANS TANIMADIK 13-6, DUST2 | 2500 ELO Yolu #32",
+      "url": "https://www.youtube.com/watch?v=tGDIV1m8miE"
     },
     {
       "zaman": "2026-12-05T09:30:00.000Z",
