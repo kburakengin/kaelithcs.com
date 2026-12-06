@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-05T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Bir akıllı bu ya | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/zC74mCbOPsw"
-    },
-    {
       "zaman": "2026-12-06T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-06T17:00:00.000Z",
-      "tur": "KAELITH İFŞA",
-      "short": false
+      "tur": "KAELITH İFŞA #9",
+      "short": false,
+      "baslik": "184 kez tek mermi sıkmadan öldüm 🫥 | KAELITH İFŞA #9",
+      "url": "https://www.youtube.com/watch?v=hqyFcbbsxo8"
     },
     {
       "zaman": "2026-12-06T19:30:00.000Z",
