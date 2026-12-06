@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-05T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Sen benim kim olduğumu biliyor musun? | CS2 Dust2",
-      "url": "https://www.youtube.com/shorts/QKUKf4rjKO4"
-    },
-    {
       "zaman": "2026-12-05T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-06T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bizimki alacak şimdi | CS2 Mirage",
+      "url": "https://www.youtube.com/shorts/B6Z7ST6949U"
     },
     {
       "zaman": "2026-12-06T15:00:00.000Z",
