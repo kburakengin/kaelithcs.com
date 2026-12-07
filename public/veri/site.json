@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-06T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Merdiven çıkmak sağlığa zararlı | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/OEgq3wylm44"
-    },
-    {
       "zaman": "2026-12-07T09:00:00.000Z",
       "tur": "2500 ELO Yolu #34",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-07T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Kaç dedim ama kendim kaçmadım | CS2 Dust2",
+      "url": "https://www.youtube.com/shorts/pABXvLntY0s"
     },
     {
       "zaman": "2026-12-07T19:30:00.000Z",
