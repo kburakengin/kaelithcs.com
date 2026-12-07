@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-07T09:00:00.000Z",
-      "tur": "2500 ELO Yolu #34",
-      "short": false,
-      "baslik": "2102'Den 2121'e: +19 ELO, Inferno 13-11 | 2500 ELO Yolu #34",
-      "url": "https://www.youtube.com/watch?v=2Is6qJc_xZ4"
-    },
-    {
       "zaman": "2026-12-07T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-07T19:30:00.000Z",
       "tur": "Konuşma",
-      "short": false
+      "short": false,
+      "baslik": "\"Kanki çıkacak dedim ya\" | CS2 Cache",
+      "url": "https://www.youtube.com/watch?v=r7QsDtakuzA"
     },
     {
       "zaman": "2026-12-08T09:30:00.000Z",
