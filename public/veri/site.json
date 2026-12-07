@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-06T17:00:00.000Z",
-      "tur": "KAELITH İFŞA #9",
-      "short": false,
-      "baslik": "184 kez tek mermi sıkmadan öldüm 🫥 | KAELITH İFŞA #9",
-      "url": "https://www.youtube.com/watch?v=hqyFcbbsxo8"
-    },
-    {
       "zaman": "2026-12-06T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-07T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Onu ne ara vurdunuz oğlum? | CS2 Inferno",
+      "url": "https://www.youtube.com/shorts/BjYDSlJevGo"
     },
     {
       "zaman": "2026-12-07T15:00:00.000Z",
