@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-06T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Bravo, A'ya aldı | CS2 Ancient",
-      "url": "https://www.youtube.com/shorts/PksRAf4XyXA"
-    },
-    {
       "zaman": "2026-12-06T17:00:00.000Z",
       "tur": "KAELITH İFŞA #9",
       "short": false,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-07T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
-      "short": false
+      "tur": "2500 ELO Yolu #34",
+      "short": false,
+      "baslik": "2102'Den 2121'e: +19 ELO, Inferno 13-11 | 2500 ELO Yolu #34",
+      "url": "https://www.youtube.com/watch?v=2Is6qJc_xZ4"
     },
     {
       "zaman": "2026-12-07T09:30:00.000Z",
