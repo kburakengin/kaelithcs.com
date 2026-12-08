@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-07T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Onu ne ara vurdunuz oğlum? | CS2 Inferno",
-      "url": "https://www.youtube.com/shorts/BjYDSlJevGo"
-    },
-    {
       "zaman": "2026-12-07T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-08T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Ancient B Savunması | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/HdC_XlKLYqg"
     },
     {
       "zaman": "2026-12-08T15:00:00.000Z",
