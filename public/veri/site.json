@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-07T19:30:00.000Z",
-      "tur": "Konuşma",
-      "short": false,
-      "baslik": "\"Kanki çıkacak dedim ya\" | CS2 Cache",
-      "url": "https://www.youtube.com/watch?v=r7QsDtakuzA"
-    },
-    {
       "zaman": "2026-12-08T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-08T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "AWP ile 3K | CS2 Mirage",
+      "url": "https://www.youtube.com/shorts/Ehh0MgPB8bE"
     },
     {
       "zaman": "2026-12-09T09:00:00.000Z",
