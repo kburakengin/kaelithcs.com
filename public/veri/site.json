@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-09T09:00:00.000Z",
-      "tur": "Tam maç",
-      "short": false,
-      "baslik": "2121'den 2180'e: +59 ELO, ANUBIS 13-8 | 2500 ELO Yolu #35",
-      "url": "https://www.youtube.com/watch?v=67iN9la2eCw"
-    },
-    {
       "zaman": "2026-12-09T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-09T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bot musun be dayı! | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/tBwOb7poHHA"
     }
   ],
   "elo": {
