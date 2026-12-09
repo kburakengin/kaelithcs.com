@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-08T15:00:00.000Z",
-      "tur": "Silah Derlemesi #4",
-      "short": false,
-      "baslik": "Sadece AWP: 24 kill | CS2",
-      "url": "https://www.youtube.com/watch?v=ELI5gHUlqvM"
-    },
-    {
       "zaman": "2026-12-08T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-09T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Ben de ace atayım diye peekliyordum | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/UV5F8fQwiUU"
     },
     {
       "zaman": "2026-12-09T15:00:00.000Z",
