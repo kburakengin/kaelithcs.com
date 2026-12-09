@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-08T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "AWP ile 3K | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/Ehh0MgPB8bE"
-    },
-    {
       "zaman": "2026-12-09T09:00:00.000Z",
       "tur": "Tam maç",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-09T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "AK-47 ile 4K | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/CUMSihwKLgw"
     },
     {
       "zaman": "2026-12-09T19:30:00.000Z",
