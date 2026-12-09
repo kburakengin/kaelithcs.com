@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-08T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Ancient B Savunması | CS2 Ancient",
-      "url": "https://www.youtube.com/shorts/HdC_XlKLYqg"
-    },
-    {
       "zaman": "2026-12-08T15:00:00.000Z",
       "tur": "Silah Derlemesi #4",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-09T09:00:00.000Z",
       "tur": "Tam maç",
-      "short": false
+      "short": false,
+      "baslik": "2121'den 2180'e: +59 ELO, ANUBIS 13-8 | 2500 ELO Yolu #35",
+      "url": "https://www.youtube.com/watch?v=67iN9la2eCw"
     },
     {
       "zaman": "2026-12-09T09:30:00.000Z",
