@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-09T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "AK-47 ile 4K | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/CUMSihwKLgw"
-    },
-    {
       "zaman": "2026-12-09T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-14T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bu nasıl 3K? | CS2 Mirage",
+      "url": "https://www.youtube.com/shorts/IphGO8I8rb8"
     },
     {
       "zaman": "2026-12-14T15:00:00.000Z",
@@ -125,6 +120,11 @@
       "zaman": "2026-12-21T09:00:00.000Z",
       "tur": "2500 ELO Yolu",
       "short": false
+    },
+    {
+      "zaman": "2026-12-21T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
     }
   ],
   "elo": {
