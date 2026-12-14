@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-09T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Ben de ace atayım diye peekliyordum | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/UV5F8fQwiUU"
-    },
-    {
       "zaman": "2026-12-09T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -20,6 +13,118 @@
       "short": true,
       "baslik": "Bot musun be dayı! | CS2 Anubis",
       "url": "https://www.youtube.com/shorts/tBwOb7poHHA"
+    },
+    {
+      "zaman": "2026-12-14T09:00:00.000Z",
+      "tur": "2500 ELO Yolu #35",
+      "short": false,
+      "baslik": "2180'DEN 2192'YE: +12 ELO, CACHE 13-5 | 2500 ELO Yolu #35",
+      "url": "https://www.youtube.com/watch?v=NhUYS_cgHOY"
+    },
+    {
+      "zaman": "2026-12-14T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-14T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-14T19:30:00.000Z",
+      "tur": "Konuşma",
+      "short": false
+    },
+    {
+      "zaman": "2026-12-15T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-15T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-16T09:00:00.000Z",
+      "tur": "2500 ELO Yolu",
+      "short": false
+    },
+    {
+      "zaman": "2026-12-16T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-16T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-17T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-18T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-18T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-18T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-19T09:00:00.000Z",
+      "tur": "2500 ELO Yolu",
+      "short": false
+    },
+    {
+      "zaman": "2026-12-19T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-19T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-19T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-20T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-20T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-20T17:00:00.000Z",
+      "tur": "KAELITH İFŞA",
+      "short": false
+    },
+    {
+      "zaman": "2026-12-20T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-21T09:00:00.000Z",
+      "tur": "2500 ELO Yolu",
+      "short": false
     }
   ],
   "elo": {
