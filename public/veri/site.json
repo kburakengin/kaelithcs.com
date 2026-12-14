@@ -1,20 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-09T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Bot musun be dayı! | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/tBwOb7poHHA"
-    },
-    {
-      "zaman": "2026-12-14T09:00:00.000Z",
-      "tur": "2500 ELO Yolu #35",
-      "short": false,
-      "baslik": "2180'DEN 2192'YE: +12 ELO, CACHE 13-5 | 2500 ELO Yolu #35",
-      "url": "https://www.youtube.com/watch?v=NhUYS_cgHOY"
-    },
-    {
       "zaman": "2026-12-14T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,12 +10,16 @@
     {
       "zaman": "2026-12-14T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Birazcık çılgınca oynayayım | CS2 Mirage",
+      "url": "https://www.youtube.com/shorts/WkWBniG3IU4"
     },
     {
       "zaman": "2026-12-14T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "İkisi temiz, üçüncüsü kıl payı | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/5eT75-2z4UA"
     },
     {
       "zaman": "2026-12-14T19:30:00.000Z",
@@ -158,6 +148,11 @@
     },
     {
       "zaman": "2026-12-21T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-21T15:00:00.000Z",
       "tur": "Short",
       "short": true
     }
