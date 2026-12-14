@@ -52,6 +52,11 @@
       "short": true
     },
     {
+      "zaman": "2026-12-15T15:00:00.000Z",
+      "tur": "Silah Derlemesi",
+      "short": false
+    },
+    {
       "zaman": "2026-12-15T19:30:00.000Z",
       "tur": "Short",
       "short": true
