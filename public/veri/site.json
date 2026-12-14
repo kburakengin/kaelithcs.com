@@ -1,20 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-14T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Bu nasıl 3K? | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/IphGO8I8rb8"
-    },
-    {
-      "zaman": "2026-12-14T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Birazcık çılgınca oynayayım | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/WkWBniG3IU4"
-    },
-    {
       "zaman": "2026-12-14T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,12 +10,16 @@
     {
       "zaman": "2026-12-14T19:30:00.000Z",
       "tur": "Konuşma",
-      "short": false
+      "short": false,
+      "baslik": "Koşarken sıktım, öldüler kanki | CS2 Anubis",
+      "url": "https://www.youtube.com/watch?v=TXfkqflbH2c"
     },
     {
       "zaman": "2026-12-14T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Nasıl gülüyor la? | CS2 Mirage",
+      "url": "https://www.youtube.com/shorts/zrONYYUVD6M"
     },
     {
       "zaman": "2026-12-15T09:30:00.000Z",
@@ -153,6 +143,11 @@
     },
     {
       "zaman": "2026-12-21T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-21T19:30:00.000Z",
       "tur": "Short",
       "short": true
     }
