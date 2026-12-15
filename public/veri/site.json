@@ -1,20 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-14T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "İkisi temiz, üçüncüsü kıl payı | CS2 Ancient",
-      "url": "https://www.youtube.com/shorts/5eT75-2z4UA"
-    },
-    {
-      "zaman": "2026-12-14T19:30:00.000Z",
-      "tur": "Konuşma",
-      "short": false,
-      "baslik": "Koşarken sıktım, öldüler kanki | CS2 Anubis",
-      "url": "https://www.youtube.com/watch?v=TXfkqflbH2c"
-    },
-    {
       "zaman": "2026-12-14T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,12 +10,16 @@
     {
       "zaman": "2026-12-15T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Kit alacağız diye öldük ama abi | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/WwuoN4cZ6KA"
     },
     {
       "zaman": "2026-12-15T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Çıkamaz oradan | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/v1Cg9V66_-U"
     },
     {
       "zaman": "2026-12-15T15:00:00.000Z",
