@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-15T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Çıkamaz oradan | CS2 Ancient",
-      "url": "https://www.youtube.com/shorts/v1Cg9V66_-U"
-    },
-    {
       "zaman": "2026-12-15T15:00:00.000Z",
       "tur": "Silah Derlemesi #1",
       "short": false,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-16T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
-      "short": false
+      "tur": "2500 ELO Yolu #36",
+      "short": false,
+      "baslik": "2192'DEN 2198'E: +6 ELO, MIRAGE 13-5 | 2500 ELO Yolu #36",
+      "url": "https://www.youtube.com/watch?v=rmoBdgH2-YM"
     },
     {
       "zaman": "2026-12-16T09:30:00.000Z",
