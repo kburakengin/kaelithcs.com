@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-15T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Ne diyorsun be? | CS2 Ancient",
-      "url": "https://www.youtube.com/shorts/VE0tYZuizBI"
-    },
-    {
       "zaman": "2026-12-16T09:00:00.000Z",
       "tur": "2500 ELO Yolu #36",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-16T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Eco topluyoruz | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/pFN6NYkuxts"
     },
     {
       "zaman": "2026-12-16T19:30:00.000Z",
@@ -135,10 +130,15 @@
       "zaman": "2026-12-23T09:30:00.000Z",
       "tur": "Short",
       "short": true
+    },
+    {
+      "zaman": "2026-12-23T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
     }
   ],
   "elo": {
-    "simdi": 2038,
+    "simdi": 2008,
     "baslangic": 2000,
     "hedef": 2500,
     "maclar": [
