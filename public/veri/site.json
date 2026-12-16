@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-15T15:00:00.000Z",
-      "tur": "Silah Derlemesi #1",
-      "short": false,
-      "baslik": "44 AK-47 KAFA, TEK ŞARKIDA | CS2",
-      "url": "https://www.youtube.com/watch?v=jB5zQFcPZtA"
-    },
-    {
       "zaman": "2026-12-15T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-16T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "8 HP kalmıştı, 3K'yı yine de tamamladım 🤯 | CS2 Inferno",
+      "url": "https://www.youtube.com/shorts/lbUrELCBu6I"
     },
     {
       "zaman": "2026-12-16T15:00:00.000Z",
@@ -133,6 +128,11 @@
     },
     {
       "zaman": "2026-12-22T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-23T09:30:00.000Z",
       "tur": "Short",
       "short": true
     }
