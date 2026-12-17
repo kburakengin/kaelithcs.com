@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-16T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "8 HP kalmıştı, 3K'yı yine de tamamladım 🤯 | CS2 Inferno",
-      "url": "https://www.youtube.com/shorts/lbUrELCBu6I"
-    },
-    {
       "zaman": "2026-12-16T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-17T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Retake vakti | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/CHHAdWbqgRk"
     },
     {
       "zaman": "2026-12-17T15:00:00.000Z",
