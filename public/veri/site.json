@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-16T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Bu sefer gerçekten gözü kapalı | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/KLOE8ze6OCk"
-    },
-    {
       "zaman": "2026-12-17T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-17T17:00:00.000Z",
-      "tur": "KAELITH İFŞA",
-      "short": false
+      "tur": "KAELITH İFŞA #10",
+      "short": false,
+      "baslik": "22 kez kör öldüm 😵 | KAELITH İFŞA #10",
+      "url": "https://www.youtube.com/watch?v=qzpSY1dnZTg"
     },
     {
       "zaman": "2026-12-18T09:30:00.000Z",
