@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-16T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Eco topluyoruz | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/pFN6NYkuxts"
-    },
-    {
       "zaman": "2026-12-16T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-17T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Ney. Ney. Ney. | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/lUG7ab-wMxM"
     },
     {
       "zaman": "2026-12-17T17:00:00.000Z",
