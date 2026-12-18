@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-17T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Retake vakti | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/CHHAdWbqgRk"
-    },
-    {
       "zaman": "2026-12-17T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-18T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Eco'dayım ama gönlüm full buy | CS2 Nuke",
+      "url": "https://www.youtube.com/shorts/j7xZsiWGe5w"
     },
     {
       "zaman": "2026-12-18T15:00:00.000Z",
