@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-17T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Ney. Ney. Ney. | CS2 Ancient",
-      "url": "https://www.youtube.com/shorts/lUG7ab-wMxM"
-    },
-    {
       "zaman": "2026-12-17T17:00:00.000Z",
       "tur": "KAELITH İFŞA #10",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-18T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Aman diyeyim... | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/1B4C1OtQNP8"
     },
     {
       "zaman": "2026-12-18T19:30:00.000Z",
@@ -115,6 +110,11 @@
       "zaman": "2026-12-23T19:30:00.000Z",
       "tur": "Short",
       "short": true
+    },
+    {
+      "zaman": "2026-12-25T15:00:00.000Z",
+      "tur": "Silah Derlemesi",
+      "short": false
     }
   ],
   "elo": {
