@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-17T17:00:00.000Z",
-      "tur": "KAELITH İFŞA #10",
-      "short": false,
-      "baslik": "22 kez kör öldüm 😵 | KAELITH İFŞA #10",
-      "url": "https://www.youtube.com/watch?v=qzpSY1dnZTg"
-    },
-    {
       "zaman": "2026-12-18T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-18T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "M4A4 ile 3K | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/SkOyFYRZL7s"
     },
     {
       "zaman": "2026-12-19T09:00:00.000Z",
