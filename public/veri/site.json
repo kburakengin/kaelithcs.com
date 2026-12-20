@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-19T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Geldik geldik, bir saniye | CS2 Ancient",
-      "url": "https://www.youtube.com/shorts/fDGZI6dbY7w"
-    },
-    {
       "zaman": "2026-12-19T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-20T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "5-13 maçtan elimde kalan bu | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/2cGXY3PTCU4"
     },
     {
       "zaman": "2026-12-20T15:00:00.000Z",
