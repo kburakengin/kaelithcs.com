@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-19T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "4K, son ikisi 10 HP ile 🏥 | CS2 Inferno",
-      "url": "https://www.youtube.com/shorts/M7BVylHQIfM"
-    },
-    {
       "zaman": "2026-12-20T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-20T17:00:00.000Z",
-      "tur": "KAELITH İFŞA",
-      "short": false
+      "tur": "KAELITH İFŞA #11",
+      "short": false,
+      "baslik": "29 kez şarjör değiştirirken öldüm 🔄 | KAELITH İFŞA #11",
+      "url": "https://www.youtube.com/watch?v=O4vSqpNsV1Y"
     },
     {
       "zaman": "2026-12-20T19:30:00.000Z",
