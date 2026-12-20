@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-19T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Vurmuyom bak, vurmuyom | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/gdL05fxT3jM"
-    },
-    {
       "zaman": "2026-12-19T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-20T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Helal kanki la |  CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/STLhi4OIY0U"
     },
     {
       "zaman": "2026-12-20T17:00:00.000Z",
