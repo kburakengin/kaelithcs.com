@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-20T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Short öldü, con öldü, ticket öldü | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/vMScGDGBlvc"
-    },
-    {
       "zaman": "2026-12-21T09:00:00.000Z",
       "tur": "2500 ELO Yolu #38",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-21T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Son zamanlardaki en iyi retake | CS2 Dust2",
+      "url": "https://www.youtube.com/shorts/lZN2BvoTH38"
     },
     {
       "zaman": "2026-12-21T19:30:00.000Z",
