@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-20T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Helal kanki la |  CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/STLhi4OIY0U"
-    },
-    {
       "zaman": "2026-12-20T17:00:00.000Z",
       "tur": "KAELITH İFŞA #11",
       "short": false,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-21T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
-      "short": false
+      "tur": "2500 ELO Yolu #38",
+      "short": false,
+      "baslik": "Bekle bizi 2500, bekle… biraz daha bekle | 2500 ELO Yolu #38",
+      "url": "https://www.youtube.com/watch?v=G6X43tBwMLA"
     },
     {
       "zaman": "2026-12-21T09:30:00.000Z",
