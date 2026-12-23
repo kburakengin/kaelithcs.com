@@ -22,6 +22,11 @@
       "url": "https://www.youtube.com/shorts/vQLnsgE8wEA"
     },
     {
+      "zaman": "2026-12-23T09:00:00.000Z",
+      "tur": "2500 ELO Yolu",
+      "short": false
+    },
+    {
       "zaman": "2026-12-23T09:30:00.000Z",
       "tur": "Short",
       "short": true
@@ -37,13 +42,98 @@
       "short": true
     },
     {
+      "zaman": "2026-12-24T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-24T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-25T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
       "zaman": "2026-12-25T15:00:00.000Z",
       "tur": "Silah Derlemesi",
       "short": false
+    },
+    {
+      "zaman": "2026-12-25T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-26T09:00:00.000Z",
+      "tur": "2500 ELO Yolu",
+      "short": false
+    },
+    {
+      "zaman": "2026-12-26T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-26T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-26T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-27T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-27T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-27T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-28T09:00:00.000Z",
+      "tur": "2500 ELO Yolu",
+      "short": false
+    },
+    {
+      "zaman": "2026-12-28T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-28T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-28T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-29T09:30:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2026-12-29T19:30:00.000Z",
+      "tur": "Short",
+      "short": true
     }
   ],
   "elo": {
-    "simdi": 1891,
+    "simdi": 1939,
     "baslangic": 2000,
     "hedef": 2500,
     "maclar": [
@@ -570,6 +660,14 @@
       {
         "zaman": "2026-12-20T22:49:35.699Z",
         "elo": 1891
+      },
+      {
+        "zaman": "2026-12-22T21:45:08.656Z",
+        "elo": 1913
+      },
+      {
+        "zaman": "2026-12-22T22:36:44.956Z",
+        "elo": 1939
       }
     ]
   },
