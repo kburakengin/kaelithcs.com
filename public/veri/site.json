@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-23T09:00:00.000Z",
-      "tur": "2500 ELO Yolu #39",
-      "short": false,
-      "baslik": "2 maç üst üste gitti, 2144'e düştüm | 2500 ELO Yolu #39",
-      "url": "https://www.youtube.com/watch?v=JHhq4uQKXds"
-    },
-    {
       "zaman": "2026-12-23T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-23T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "17 HP , hepsi HS ama yetmedi | CS2 Inferno",
+      "url": "https://www.youtube.com/shorts/XSYJ72DhzIk"
     },
     {
       "zaman": "2026-12-24T09:30:00.000Z",
