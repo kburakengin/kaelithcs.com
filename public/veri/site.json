@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-21T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Bu takım farklı bir karaktere sahip | CS2 Cache",
-      "url": "https://www.youtube.com/shorts/PNVaw_fb3L8"
-    },
-    {
       "zaman": "2026-12-22T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-23T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
-      "short": false
+      "tur": "2500 ELO Yolu #39",
+      "short": false,
+      "baslik": "2 maç üst üste gitti, 2144'e düştüm | 2500 ELO Yolu #39",
+      "url": "https://www.youtube.com/watch?v=JHhq4uQKXds"
     },
     {
       "zaman": "2026-12-23T09:30:00.000Z",
