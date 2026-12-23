@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-22T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "10-13 kaybettik ama bu round bizim | CS2 Dust2",
-      "url": "https://www.youtube.com/shorts/vQLnsgE8wEA"
-    },
-    {
       "zaman": "2026-12-23T09:00:00.000Z",
       "tur": "2500 ELO Yolu #39",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-23T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Kafadan başka yer bilmiyorum | CS2 Mirage",
+      "url": "https://www.youtube.com/shorts/4nvl8GH_zPU"
     },
     {
       "zaman": "2026-12-23T19:30:00.000Z",
