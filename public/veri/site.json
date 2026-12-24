@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-23T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Flash yemişken aimmaxxing | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/E_Yc_gC4o9Y"
-    },
-    {
       "zaman": "2026-12-23T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-24T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bu nasıl 3K? | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/ap0KUC8u780"
     },
     {
       "zaman": "2026-12-24T19:30:00.000Z",
