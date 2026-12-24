@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-23T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Kafadan başka yer bilmiyorum | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/4nvl8GH_zPU"
-    },
-    {
       "zaman": "2026-12-23T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-24T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Prompt: pistol'ü al, sakın hata yapma | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/xOwdUKYKFEs"
     },
     {
       "zaman": "2026-12-25T09:30:00.000Z",
