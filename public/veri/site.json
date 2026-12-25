@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-24T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Prompt: pistol'ü al, sakın hata yapma | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/xOwdUKYKFEs"
-    },
-    {
       "zaman": "2026-12-25T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-25T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "FACEIT 10 lobisinde AK-47 ile 3K | CS2 Cache",
+      "url": "https://www.youtube.com/shorts/iCf3-0FOse4"
     },
     {
       "zaman": "2026-12-26T09:00:00.000Z",
