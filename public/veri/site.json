@@ -1,45 +1,25 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-25T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Prompt: sadece kafa. Sakın hata yapma | CS2 Inferno",
-      "url": "https://www.youtube.com/shorts/iPpkHOe1V7M"
-    },
-    {
-      "zaman": "2026-12-25T15:00:00.000Z",
-      "tur": "Silah Derlemesi #2",
-      "short": false,
-      "baslik": "22 AWP KILL, TEK ŞARKIDA | CS2",
-      "url": "https://www.youtube.com/watch?v=IzIHOB6Rfpk"
-    },
-    {
-      "zaman": "2026-12-25T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "FACEIT 10 lobisinde AK-47 ile 3K | CS2 Cache",
-      "url": "https://www.youtube.com/shorts/iCf3-0FOse4"
-    },
-    {
-      "zaman": "2026-12-26T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
-      "short": false
-    },
-    {
       "zaman": "2026-12-26T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "AK-47 ile 3K | CS2 Cache",
+      "url": "https://www.youtube.com/shorts/saGGC-2egHQ"
     },
     {
       "zaman": "2026-12-26T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Kitimi alsanıza ya | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/nSq1C98SqSg"
     },
     {
       "zaman": "2026-12-26T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "İki kişi dedi, üç kafa geldi | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/JMtxYprrrrg"
     },
     {
       "zaman": "2026-12-27T09:30:00.000Z",
