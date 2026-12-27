@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-26T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "İki kişi dedi, üç kafa geldi | CS2 Ancient",
-      "url": "https://www.youtube.com/shorts/JMtxYprrrrg"
-    },
-    {
       "zaman": "2026-12-27T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-27T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Deneyeceğim. | CS2 Cache",
+      "url": "https://www.youtube.com/shorts/8cHbXMON2K8"
     },
     {
       "zaman": "2026-12-28T09:00:00.000Z",
