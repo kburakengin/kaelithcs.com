@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-26T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "AK-47 ile 3K | CS2 Cache",
-      "url": "https://www.youtube.com/shorts/saGGC-2egHQ"
-    },
-    {
       "zaman": "2026-12-26T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-27T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Son mermiyle 4K tamamladım | CS2 Mirage",
+      "url": "https://www.youtube.com/shorts/n8Ebnrcbnrg"
     },
     {
       "zaman": "2026-12-27T15:00:00.000Z",
