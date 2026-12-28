@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-27T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Deneyeceğim. | CS2 Cache",
-      "url": "https://www.youtube.com/shorts/8cHbXMON2K8"
-    },
-    {
       "zaman": "2026-12-28T09:00:00.000Z",
       "tur": "2500 ELO Yolu #41",
       "short": false,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-28T15:00:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "7 HP, daha 3 kişi var. Sakın hata yapma. | CS2 Cache",
+      "url": "https://www.youtube.com/shorts/MweS9H3jlK4"
     },
     {
       "zaman": "2026-12-28T19:30:00.000Z",
