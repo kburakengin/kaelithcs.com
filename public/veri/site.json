@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-28T09:00:00.000Z",
-      "tur": "2500 ELO Yolu #41",
-      "short": false,
-      "baslik": "TAKIM NEREDE? 8-13, INFERNO | 2500 ELO Yolu #41",
-      "url": "https://www.youtube.com/watch?v=HeVI_z34eng"
-    },
-    {
       "zaman": "2026-12-28T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-28T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Ben 4K alırken o çarpılıyordu | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/D3w08FwkO70"
     },
     {
       "zaman": "2026-12-29T09:30:00.000Z",
