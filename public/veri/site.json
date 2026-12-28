@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-27T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Skor 7-13 ama canım hâlâ 100 | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/wCIdnGoQ2Mw"
-    },
-    {
       "zaman": "2026-12-27T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-28T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "22-19'luk maçın fragmanı | CS2 Cache",
+      "url": "https://www.youtube.com/shorts/SHCKGQaY61c"
     },
     {
       "zaman": "2026-12-28T15:00:00.000Z",
