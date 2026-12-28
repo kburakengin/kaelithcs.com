@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-27T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Son mermiyle 4K tamamladım | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/n8Ebnrcbnrg"
-    },
-    {
       "zaman": "2026-12-27T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-28T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
-      "short": false
+      "tur": "2500 ELO Yolu #41",
+      "short": false,
+      "baslik": "TAKIM NEREDE? 8-13, INFERNO | 2500 ELO Yolu #41",
+      "url": "https://www.youtube.com/watch?v=HeVI_z34eng"
     },
     {
       "zaman": "2026-12-28T09:30:00.000Z",
