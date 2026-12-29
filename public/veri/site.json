@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-28T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "7 HP, daha 3 kişi var. Sakın hata yapma. | CS2 Cache",
-      "url": "https://www.youtube.com/shorts/MweS9H3jlK4"
-    },
-    {
       "zaman": "2026-12-28T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-29T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bu nasıl 3K? | CS2 Cache",
+      "url": "https://www.youtube.com/shorts/5nsk7yiRnVs"
     }
   ],
   "elo": {
