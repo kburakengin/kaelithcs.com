@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-28T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Ben 4K alırken o çarpılıyordu | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/D3w08FwkO70"
-    },
-    {
       "zaman": "2026-12-29T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -23,8 +16,10 @@
     },
     {
       "zaman": "2026-12-30T09:00:00.000Z",
-      "tur": "2500 ELO Yolu",
-      "short": false
+      "tur": "2500 ELO Yolu #42",
+      "short": false,
+      "baslik": "2124'TEN 2133'E: +9 ELO, MIRAGE 13-6 | 2500 ELO Yolu #42",
+      "url": "https://www.youtube.com/watch?v=LFSilY74Wyw"
     },
     {
       "zaman": "2026-12-30T09:30:00.000Z",
