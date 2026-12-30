@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-30T09:00:00.000Z",
-      "tur": "2500 ELO Yolu #42",
-      "short": false,
-      "baslik": "2124'TEN 2133'E: +9 ELO, MIRAGE 13-6 | 2500 ELO Yolu #42",
-      "url": "https://www.youtube.com/watch?v=LFSilY74Wyw"
-    },
-    {
       "zaman": "2026-12-30T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-30T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Dördüncüye kafa nasip olmadı | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/P3CAIxTRtbw"
     },
     {
       "zaman": "2026-12-31T09:30:00.000Z",
@@ -138,6 +133,11 @@
     },
     {
       "zaman": "2027-01-06T15:00:00.000Z",
+      "tur": "Short",
+      "short": true
+    },
+    {
+      "zaman": "2027-01-06T19:30:00.000Z",
       "tur": "Short",
       "short": true
     }
