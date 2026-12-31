@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-30T09:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Smoke ekleyecektim, HS ekledim | CS2 Mirage",
-      "url": "https://www.youtube.com/shorts/vmDYLMcWVOs"
-    },
-    {
       "zaman": "2026-12-30T15:00:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2026-12-31T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "3 kişi 3 kafa, sadece kafa | CS2 Ancient",
+      "url": "https://www.youtube.com/shorts/VBZMxrx695s"
     },
     {
       "zaman": "2026-12-31T19:30:00.000Z",
