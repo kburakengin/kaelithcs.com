@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-31T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Benim flash mı senin önünde patladı? | CS2 Cache",
-      "url": "https://www.youtube.com/shorts/yhN2ZrH_KDk"
-    },
-    {
       "zaman": "2027-01-01T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2027-01-01T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bu nasıl 3K? | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/NHzzXV_LGeE"
     },
     {
       "zaman": "2027-01-02T09:00:00.000Z",
