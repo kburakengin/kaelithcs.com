@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2026-12-30T19:30:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Dördüncüye kafa nasip olmadı | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/P3CAIxTRtbw"
-    },
-    {
       "zaman": "2026-12-31T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2027-01-01T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Flash yedim, nişanım düzeldi | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/dh-hycWwGZk"
     },
     {
       "zaman": "2027-01-01T15:00:00.000Z",
