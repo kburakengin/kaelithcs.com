@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2027-01-02T09:00:00.000Z",
-      "tur": "2500 ELO Yolu #43",
-      "short": false,
-      "baslik": "8 ELO GİTTİ, 2125'E DÜŞTÜM | 2500 ELO Yolu #43",
-      "url": "https://www.youtube.com/watch?v=xAunlqg2RHY"
-    },
-    {
       "zaman": "2027-01-02T09:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2027-01-02T19:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Smoke'u sordum, cevabı kafadan geldi | CS2 Cache",
+      "url": "https://www.youtube.com/shorts/dQt8B_t6Bx8"
     },
     {
       "zaman": "2027-01-03T09:30:00.000Z",
