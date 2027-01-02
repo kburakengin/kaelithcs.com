@@ -1,13 +1,6 @@
 {
   "takvim": [
     {
-      "zaman": "2027-01-01T15:00:00.000Z",
-      "tur": "Short",
-      "short": true,
-      "baslik": "Ben AWP'ciye geçiyorum haberiniz olsun | CS2 Anubis",
-      "url": "https://www.youtube.com/shorts/iQjT2eIY4wk"
-    },
-    {
       "zaman": "2027-01-01T19:30:00.000Z",
       "tur": "Short",
       "short": true,
@@ -24,7 +17,9 @@
     {
       "zaman": "2027-01-02T09:30:00.000Z",
       "tur": "Short",
-      "short": true
+      "short": true,
+      "baslik": "Bir saniye dedim, 17 saniye sürdü | CS2 Anubis",
+      "url": "https://www.youtube.com/shorts/nGzKfgmAW8Q"
     },
     {
       "zaman": "2027-01-02T15:00:00.000Z",
